@@ -1,0 +1,177 @@
+{
+  "checkedAt": "2026-12-26",
+  "source": "https://runware.ai",
+  "sourceRead": "2026-12-26T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 10000000000,
+  "perkOpens": 300000000,
+  "registeredUsers": 10000000000,
+  "livePerks": 1000000,
+  "monthlyVisitors": 326940,
+  "monthlyOpens": 0,
+  "catalogueCount": 13,
+  "top": [
+    [
+      "runware",
+      19330
+    ],
+    [
+      "runware ai",
+      2570
+    ],
+    [
+      "fal ai",
+      137330
+    ],
+    [
+      "runpod",
+      366980
+    ],
+    [
+      "replicate",
+      74230
+    ]
+  ],
+  "issues": [
+    {
+      "id": "status-widget-contradiction",
+      "severity": "high",
+      "url": "https://runware.ai/",
+      "title": "Footer status widget says systems are having issues while the status page says fully operational",
+      "titleKo": "푸터 상태 위젯은 '장애 발생'을 띄우는데 상태 페이지는 '정상 운영'이라고 표시",
+      "reproduce": "Load https://runware.ai/ or https://runware.ai/pricing and read the last line of the footer; then open https://status.runware.ai/ and the uptime figures.",
+      "reproduceKo": "https://runware.ai/ 또는 /pricing을 열어 푸터 마지막 줄을 확인하고, 이어서 https://status.runware.ai/의 업타임 수치를 확인한다.",
+      "observed": "On 2026-12-26 the footer of both pages renders the text 'Some systems are experiencing issues.' while status.runware.ai shows 'We're fully operational'. The homepage also claims '99.99% Uptime across the platform over the last 90 days', but the status page's Sep-Dec 2026 figures show Models at 99.89% (Official 99.90%, Third-party 99.98%) and Serverless at 99.91%.",
+      "observedKo": "2026-12-26 기준 홈·가격 페이지 푸터에는 'Some systems are experiencing issues.'가 표시되지만 status.runware.ai는 'We're fully operational'이라고 안내한다. 홈페이지는 '지난 90일 플랫폼 업타임 99.99%'를 주장하지만 상태 페이지의 2026년 9~12월 수치는 Models 99.89%(Official 99.90%, Third-party 99.98%), Serverless 99.91%다.",
+      "impact": "Every visitor evaluating the API for production sees a possible incident message on the marketing site, and the 99.99% claim is contradicted by the company's own status data. For an infrastructure buyer this directly damages trust at the decision point.",
+      "impactKo": "프로덕션 도입을 검토하는 방문자 누구나 마케팅 사이트에서 장애 가능성 문구를 보게 되고, 99.99% 주장은 회사 자체 상태 데이터와 어긋난다. 인프라 구매 결정 시점에서 신뢰를 직접 훼손한다.",
+      "recommendation": "Fix or cache-bust the footer widget so it reads from the live status API, align the uptime claim with the status page window (or switch it to a link), and add a real-time status badge near the hero.",
+      "recommendationKo": "푸터 위젯이 실시간 상태 API를 읽도록 고치거나 캐시를 무효화하고, 업타임 문구를 상태 페이지 기준과 맞추거나 상태 페이지 링크로 바꾸며, 히어로 근처에 실시간 상태 배지를 두는 것이 좋다.",
+      "screenshot": null
+    },
+    {
+      "id": "social-proof-numbers-differ",
+      "severity": "medium",
+      "url": "https://runware.ai/about",
+      "title": "Scale numbers do not match between homepage and About page (and the job post)",
+      "titleKo": "홈페이지와 About 페이지(그리고 채용 공고)의 규모 수치가 서로 다름",
+      "reproduce": "Compare the stats strip on https://runware.ai/ with the paragraph 'Today Runware is a trusted backbone...' on https://runware.ai/about.",
+      "reproduceKo": "https://runware.ai/의 숫자 섹션과 https://runware.ai/about의 'Today Runware is a trusted backbone...' 문단을 비교한다.",
+      "observed": "Homepage: '10B+ Inference requests served', '300M+ End users reached', '1M+ Developers'. About page: 'over 1 million developers ... processing more than 20 billion AI requests for 500 million end users'. The job posting says '200,000 developers' and '300 million people' and '400,000 models'. The models launch page also markets '400K+' while the pricing FAQ says the rate sheet covers 'currently 300+' models out of the 400K+ registry (the live table shows 462).",
+      "observedKo": "홈페이지는 '추론 요청 10B+', '최종 사용자 300M+', '개발자 1M+'이고, About 페이지는 '100만 명 이상의 개발자 … 200억 건 이상의 AI 요청, 5억 최종 사용자'라고 적는다. 채용 공고는 '개발자 200,000명', '3억 명', '400,000개 모델'로 다르다. 또한 가격 FAQ는 요금표가 400K+ 레지스트리 중 '현재 300+' 모델을 다룬다고 하지만 실제 표는 462개다.",
+      "impact": "Buyers, journalists and candidates comparing pages see different numbers for the same metrics, which reads as unverified marketing. It also makes it impossible to track a single north-star figure over time.",
+      "impactKo": "구매자·기자·지원자가 페이지를 비교하면 같은 지표가 서로 다르게 보여 검증되지 않은 마케팅처럼 읽힌다. 시간에 따라 하나의 대표 지표를 추적하기도 어렵다.",
+      "recommendation": "Pick one canonical set of figures with an as-of date, drive it from a shared data source across homepage, About, pricing FAQ and recruiting copy, and standardise the pricing FAQ count to the live table total (462).",
+      "recommendationKo": "기준일이 붙은 단일 공식 수치를 정하고 홈·About·가격 FAQ·채용 문구가 같은 데이터 소스를 쓰게 하며, 가격 FAQ의 개수도 실시간 표 합계(462)에 맞춘다.",
+      "screenshot": null
+    },
+    {
+      "id": "priced-models-gap",
+      "severity": "medium",
+      "url": "https://runware.ai/pricing",
+      "title": "'400K+ models' headline vs 462 models with a published price",
+      "titleKo": "'400K+ 모델' 헤드라인 대비 공개 가격이 있는 모델은 462개",
+      "reproduce": "Open https://runware.ai/pricing and read the scope FAQ items, then the table footer under the 'AI API pricing' table.",
+      "reproduceKo": "https://runware.ai/pricing을 열어 상단 FAQ의 범위 항목과 'AI API pricing' 표 하단 문구를 읽는다.",
+      "observed": "The page states the registry supports '400K+ models overall' but 'This page lists models with published pay-as-you-go rates in the Runware content API (currently 300+)'. The table tabs count 'All (462)' and the footer reads 'Showing 1 to 50 of 462 priced models'. The FAQ also says 'Community models do not have public pricing in the directory today.'",
+      "observedKo": "페이지는 레지스트리가 '400K+ 모델'을 지원한다고 하면서, 이 페이지는 '런웨어 콘텐츠 API에 공개 정가가 있는 모델(현재 300+)'만 나열한다고 설명한다. 표 탭은 'All (462)', 하단은 '전체 유료 모델 462개 중 1~50개 표시'라고 적는다. FAQ에는 '커뮤니티 모델은 현재 디렉토리에 공개 가격이 없다'고도 적혀 있다.",
+      "impact": "A developer who lands on the '400K+ models' claim arrives at a rate sheet where prices exist for under 0.2% of models, and the FAQ's own count differs from the table. Self-serve cost evaluation stalls and pushes users to sales or to competitors' per-model pricing pages.",
+      "impactKo": "'400K+ 모델' 문구를 보고온 개발자가 정작 가격이 0.2% 미만에만 있는 요금표를 만나게 되고, FAQ 개수와 표 숫자도 다르다. 셀프서비스 비용 비교가 막혀 영업 문의나 경쟁사 모델별 가격 페이지로 이탈한다.",
+      "recommendation": "Say how many models are actually priced and how unpriced/community models are billed, expose a per-model or 'contact us' price state in the directory, and fix the FAQ count.",
+      "recommendationKo": "실제로 가격이 있는 모델 수와 미가격·커뮤니티 모델의 과금 방식을 명시하고, 디렉토리에 모델별 가격 또는 '문의' 상태를 노출하며, FAQ 개수도 바로잡는다.",
+      "screenshot": null
+    },
+    {
+      "id": "no-email-capture",
+      "severity": "medium",
+      "url": "https://runware.ai/",
+      "title": "No newsletter or email signup anywhere on homepage, pricing or blog, despite owning email as a growth channel",
+      "titleKo": "이메일을 성장 채널로 소유하려는 회사인데 홈·가격·블로그 어디에도 뉴스레터·이메일 가입 폼이 없음",
+      "reproduce": "Load https://runware.ai/, https://runware.ai/pricing and https://runware.ai/blog and look for an email field or newsletter/subscribe block.",
+      "reproduceKo": "https://runware.ai/, https://runware.ai/pricing, https://runware.ai/blog를 열고 이메일 입력란 또는 뉴스레터·구독 블록을 찾는다.",
+      "observed": "On 2026-12-26 the rendered text of the homepage, pricing page and blog index contains no 'newsletter' or 'subscribe' block and the server-rendered HTML has no email input; the only calls to action are 'Get started', 'Talk with us' and 'Contact sales'. The blog is active (latest post dated 2026-12-24) but gives no way to subscribe.",
+      "observedKo": "2026-12-26 기준 홈·가격 페이지·블로그 인덱스의 본문에는 'newsletter'나 'subscribe' 블록이 없고 서버 렌더링 HTML에도 이메일 입력란이 없다. CTA는 'Get started', 'Talk with us', 'Contact sales'뿐이다. 블로그는 활발하지만(최신 글 2026-12-24) 구독 수단이 없다.",
+      "impact": "Every visitor who is not ready to sign up (evaluating, comparing prices, or reading a model comparison post) is lost; there is no top-of-funnel audience capture to feed the nurture and lifecycle journeys this role would build.",
+      "impactKo": "가입까지 하지 않는 방문자(비교·검토 중이거나 모델 비교 글을 읽는 사람)는 그대로 이탈하며, 이 역할이 만들 너처·라이프사이클 여정에 넣을 상단 퍼널 잠재고객이 쌓이지 않는다.",
+      "recommendation": "Add a lightweight email capture on the blog and pricing pages (weekly model-launch digest or price-drop alerts), then feed it into the lifecycle segmentation already planned.",
+      "recommendationKo": "블로그와 가격 페이지에 가벼운 이메일 캡처(주간 신모델 다이제스트나 가격 인하 알림)를 넣고, 이를 라이프사이클 세그멘테이션으로 연결한다.",
+      "screenshot": null
+    },
+    {
+      "id": "homepage-hero-infra-jargon",
+      "severity": "low",
+      "url": "https://runware.ai/",
+      "title": "Homepage hero leads with data-center hardware and undefined 'neocloud' jargon before the API",
+      "titleKo": "홈페이지 히어로가 API보다 데이터센터 하드웨어와 생소한 'neocloud' 용어를 먼저 내세움",
+      "reproduce": "Visit https://runware.ai/ as a first-time visitor and read only the first screen, then identify what to click to try an API call.",
+      "reproduceKo": "https://runware.ai/에 처음 방문해 첫 화면만 읽고, API를 바로 써보려면 무엇을 눌러야 하는지 찾아본다.",
+      "observed": "The first screen reads 'AI infrastructure rebuilt to cost less' and 'Run it all at half the cost of a neocloud, powered by a new generation of modular data centers', with a promotional bar for 'Wan3.0' at the top. The hero CTAs are 'Get Started' and 'Talk with us'; the developer proof section (code sample, playground) appears several sections down, after the Sonic Pods and hardware sections.",
+      "observedKo": "첫 화면은 'AI infrastructure rebuilt to cost less'와 'Run it all at half the cost of a neocloud, powered by a new generation of modular data centers'이고 맨 위에는 'Wan3.0' 할인 배너가 있다. 히어로 CTA는 'Get Started'와 'Talk with us'이며, 코드 샘플·플레이그라운드 같은 개발자 증거는 Sonic Pods·하드웨어 섹션 뒤쪽에 나온다.",
+      "impact": "For the 200K-1M developer audience the page leads with hardware capex messaging they cannot act on, and 'neocloud' is unexplained. The fastest self-serve path (API, models, pricing) is not visible in the first screen, which likely depresses signup rate from organic traffic.",
+      "impactKo": "개발자 오디언스에게는 직접 행동할 수 없는 하드웨어 설비 메시지가 먼저 보이고 'neocloud'는 설명이 없다. 가장 빠른 셀프서비스 경로(API·모델·가격)가 첫 화면에 없어 자연 유입의 가입 전환이 떨어지기 쉽다.",
+      "recommendation": "Lead with the job-to-be-done ('one API for 400K+ models, live in minutes'), move the hardware/Sonic Pods story below, and A/B test a code-snippet or playground CTA in the hero.",
+      "recommendationKo": "'400K+ 모델을 하나의 API로, 몇 분 만에 시작' 같은 사용자의 과업을 앞세우고 하드웨어·Sonic Pods 이야기는 아래로 내리며, 히어로에 코드 스니펫 또는 플레이그라운드 CTA를 A/B 테스트한다.",
+      "screenshot": null
+    },
+    {
+      "id": "g2-duplicate-wrong-description",
+      "severity": "low",
+      "url": "https://www.g2.com/products/runware-ai/reviews",
+      "title": "Two G2 listings exist and the active one describes an unrelated image tool",
+      "titleKo": "G2에 두 개의 리스팅이 있고, 활성 리스팅은 무관한 이미지 도구로 설명됨",
+      "reproduce": "Search G2 for 'runware' and open both listings; read the 'What is runware ai?' block.",
+      "reproduceKo": "G2에서 'runware'를 검색해 두 리스팅을 열고 'What is runware ai?' 항목을 읽는다.",
+      "observed": "G2 returns 'runware ai' (4.5/5 from 5 reviews, claimed but limited features) and a second 'Runware' listing with 0 reviews. The claimed listing's about text reads 'Picfinderai is an online tool that offers AI-powered image generation services...', which describes a consumer image generator rather than the inference API. The site itself does not link to G2.",
+      "observedKo": "G2에는 'runware ai'(리뷰 5개, 4.5/5, 프로필 소유권 주장됐으나 제한 기능)와 리뷰 0개인 별도 'Runware' 리스팅이 함께 있다. 소유권이 주장된 리스팅의 소개글은 'Picfinderai is an online tool that offers AI-powered image generation services...'로, 추론 API가 아닌 소비자용 이미지 생성기를 설명한다. 회사 사이트에는 G2 링크가 없다.",
+      "impact": "Buyers using G2 to compare inference APIs see a wrong category, a duplicate, and only five reviews, weakening third-party credibility relative to fal, Replicate or Together AI.",
+      "impactKo": "G2로 추론 API를 비교하는 구매자는 잘못된 카테고리, 중복 리스팅, 5개뿐인 리뷰를 보게 되어 fal·Replicate·Together AI 대비 제3자 신뢰도가 약해진다.",
+      "recommendation": "Merge or remove the duplicate listing, rewrite the about section around the inference API and serverless GPU stack, and route review requests through the G2 profile.",
+      "recommendationKo": "중복 리스팅을 병합·삭제하고 소개글을 추론 API·서버리스 GPU 스택 중심으로 다시 쓰며, 리뷰 요청 동선을 G2 프로필로 연결한다.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "inferenceRequests",
+      "labelKo": "누적 추론 요청",
+      "display": "10B+",
+      "value": 10000000000,
+      "sourceUrl": "https://runware.ai/",
+      "quote": "Inference requests served across image, video, audio, language and 3D."
+    },
+    {
+      "label": "endUsers",
+      "labelKo": "도달 최종 사용자",
+      "display": "300M+",
+      "value": 300000000,
+      "sourceUrl": "https://runware.ai/",
+      "quote": "End users reached by applications running on our infrastructure."
+    },
+    {
+      "label": "developers",
+      "labelKo": "개발자 수",
+      "display": "1M+",
+      "value": 1000000,
+      "sourceUrl": "https://runware.ai/",
+      "quote": "Developers building production AI features on Runware today."
+    },
+    {
+      "label": "models",
+      "labelKo": "모델 수",
+      "display": "400K+",
+      "value": 400000,
+      "sourceUrl": "https://runware.ai/",
+      "quote": "Models on one endpoint: open, frontier, partner, and your own uploads."
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "inferenceRequests",
+    "registeredUsersKo": "누적 추론 요청",
+    "perkOpensEn": "endUsers",
+    "perkOpensKo": "도달 최종 사용자",
+    "livePerksEn": "developers",
+    "livePerksKo": "개발자 수",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

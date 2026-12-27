@@ -1,0 +1,151 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Runware",
+      "domain": "runware.ai",
+      "visits": 326940,
+      "mom": -18.85,
+      "search": 15.3,
+      "direct": 48.3,
+      "source": "https://vaneform.com/e/runware-ai",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "fal.ai",
+      "domain": "fal.ai",
+      "visits": 3340000,
+      "mom": 7.98,
+      "search": 22.1,
+      "direct": 59.1,
+      "source": "https://vaneform.com/e/fal-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Generative-media inference platform (image, video, audio, 3D) with hosted model APIs and its own GPU fleet; named first on Runware's price-comparison and migration pages."
+    },
+    {
+      "name": "Replicate",
+      "domain": "replicate.com",
+      "visits": 754350,
+      "mom": -16.56,
+      "search": 19.7,
+      "direct": 66.1,
+      "source": "https://vaneform.com/e/replicate-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Run, fine-tune and deploy open-source models through an API or Cog containers, billed per second of compute or per output."
+    },
+    {
+      "name": "RunPod",
+      "domain": "runpod.io",
+      "visits": 2910000,
+      "mom": 1.1,
+      "search": 12.5,
+      "direct": 57.6,
+      "source": "https://vaneform.com/e/runpod-io",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "GPU cloud for pods, serverless inference endpoints and clusters; broad low-cost GPU catalogue with per-second billing."
+    },
+    {
+      "name": "Together AI",
+      "domain": "together.ai",
+      "visits": 1210000,
+      "mom": -26.63,
+      "search": 21.6,
+      "direct": 50.3,
+      "source": "https://vaneform.com/e/together-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Serverless inference for open LLMs and image models plus GPU clusters and fine-tuning; strong on open-model token APIs."
+    },
+    {
+      "name": "Fireworks AI",
+      "domain": "fireworks.ai",
+      "visits": 628460,
+      "mom": -4.73,
+      "search": 21.6,
+      "direct": 46,
+      "source": "https://vaneform.com/e/fireworks-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Fast inference API for open LLMs, vision and image models with a serverless pay-per-token tier and dedicated deployments."
+    },
+    {
+      "name": "DeepInfra",
+      "domain": "deepinfra.com",
+      "visits": 443040,
+      "mom": -3.23,
+      "search": 29,
+      "direct": 54.5,
+      "source": "https://vaneform.com/e/deepinfra-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Low-cost serverless LLM and media inference on owned GPUs plus dedicated GPU instances; positions itself on price per token."
+    },
+    {
+      "name": "Novita AI",
+      "domain": "novita.ai",
+      "visits": 182110,
+      "mom": -32.89,
+      "search": 24.2,
+      "direct": 58,
+      "source": "https://vaneform.com/e/novita-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Model API catalogue (image, video, LLM) plus GPU instances and Agent Sandboxes, aimed at developers building generative apps."
+    },
+    {
+      "name": "Modal",
+      "domain": "modal.com",
+      "visits": 1290000,
+      "mom": 7.55,
+      "search": 16.5,
+      "direct": 74.4,
+      "source": "https://vaneform.com/e/modal-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Serverless compute platform for Python containers and AI inference with per-second GPU/CPU billing and free monthly compute credits."
+    },
+    {
+      "name": "Baseten",
+      "domain": "baseten.co",
+      "visits": 494490,
+      "mom": -24.28,
+      "search": 25.9,
+      "direct": 39.4,
+      "source": "https://vaneform.com/e/baseten-co",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Inference platform for dedicated model deployments and frontier model APIs, with training and sandboxes; popular with AI-native startups."
+    },
+    {
+      "name": "Segmind",
+      "domain": "segmind.com",
+      "visits": 157800,
+      "mom": -0.52,
+      "search": 27.7,
+      "direct": 51.6,
+      "source": "https://vaneform.com/e/segmind-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Generative media model API and workflow platform (image, video, LLM) with monthly credit plans on top of pay-as-you-go."
+    },
+    {
+      "name": "SiliconFlow",
+      "domain": "siliconflow.com",
+      "visits": 208560,
+      "mom": -24.52,
+      "search": 49.1,
+      "direct": 39.1,
+      "source": "https://vaneform.com/e/siliconflow-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Model inference platform offering open LLMs and image/video models through a unified API, strongest in China and open-model hosting."
+    }
+  ]
+}

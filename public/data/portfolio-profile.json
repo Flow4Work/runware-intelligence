@@ -1,0 +1,21 @@
+{
+  "brand": "Runware",
+  "domain": "runware.ai",
+  "markets": [
+    "US",
+    "EU"
+  ],
+  "jobRole": "Growth Marketing Manager",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-25T18:36:57.376Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

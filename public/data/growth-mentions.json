@@ -1,0 +1,684 @@
+{
+  "checkedAt": "2026-12-26",
+  "contentPages": [
+    [
+      "Home: AI infrastructure rebuilt to cost less",
+      "홈: 더 낮은 비용의 AI 인프라",
+      "https://runware.ai/"
+    ],
+    [
+      "Pricing rate sheet (462 priced models, GPU rates)",
+      "가격표(유료 모델 462개, GPU 단가)",
+      "https://runware.ai/pricing"
+    ],
+    [
+      "Model APIs: 400K+ models behind one API",
+      "모델 API: 하나의 API로 400K+ 모델",
+      "https://runware.ai/models-api"
+    ],
+    [
+      "Model directory",
+      "모델 디렉토리",
+      "https://runware.ai/models"
+    ],
+    [
+      "Serverless GPUs",
+      "서버리스 GPU",
+      "https://runware.ai/serverless"
+    ],
+    [
+      "GPU compute and reserved clusters",
+      "GPU 컴퓨트·예약 클러스터",
+      "https://runware.ai/compute"
+    ],
+    [
+      "Sonic Inference Engine",
+      "소닉 인퍼런스 엔진",
+      "https://runware.ai/sonic-inference"
+    ],
+    [
+      "Alternative: price comparison vs fal, Replicate, WaveSpeed",
+      "대안: fal·Replicate·WaveSpeed 가격 비교",
+      "https://runware.ai/alternative"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "fal.ai",
+      "price": "H100 from $2.49/hr; GPU list prices up to $12.99/hr",
+      "free": [
+        "Generative-media inference platform (image, video, audio, 3D) with hosted model APIs and its own GPU fleet; named first on Runware's price-comparison and migration pages.",
+        "이미지·비디오·오디오·3D 생성 모델 추론 API와 자체 GPU 플릿을 함께 제공하는 생성 미디어 인프라. Runware의 가격 비교·마이그레이션 페이지가 1순위로 겨냥하는 경쟁사."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://fal.ai/pricing",
+      "note": [
+        "Generative-media inference platform (image, video, audio, 3D) with hosted model APIs and its own GPU fleet; named first on Runware's price-comparison and migration pages.",
+        "이미지·비디오·오디오·3D 생성 모델 추론 API와 자체 GPU 플릿을 함께 제공하는 생성 미디어 인프라. Runware의 가격 비교·마이그레이션 페이지가 1순위로 겨냥하는 경쟁사."
+      ]
+    },
+    {
+      "name": "Replicate",
+      "price": "H100 $5.49/hr; A100 80GB $5.04/hr; L40S $3.51/hr; per-output e.g. $0.04/image",
+      "free": [
+        "Run, fine-tune and deploy open-source models through an API or Cog containers, billed per second of compute or per output.",
+        "오픈소스 모델을 API나 Cog 컨테이너로 실행·파인튜닝·배포하는 플랫폼. 컴퓨트 초 단위 또는 결과물당 과금."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://replicate.com/pricing",
+      "note": [
+        "Run, fine-tune and deploy open-source models through an API or Cog containers, billed per second of compute or per output.",
+        "오픈소스 모델을 API나 Cog 컨테이너로 실행·파인튜닝·배포하는 플랫폼. 컴퓨트 초 단위 또는 결과물당 과금."
+      ]
+    },
+    {
+      "name": "RunPod",
+      "price": "H100 PCIe $2.89/hr; H100 SXM $4.39/hr; RTX Pro 6000 $2.69/hr; per-second billing",
+      "free": [
+        "GPU cloud for pods, serverless inference endpoints and clusters; broad low-cost GPU catalogue with per-second billing.",
+        "GPU 포드·서버리스 추론 엔드포인트·클러스터를 제공하는 GPU 클라우드. 초 단위 과금과 폭넓은 저가 GPU 라인업이 강점."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.runpod.io/pricing",
+      "note": [
+        "GPU cloud for pods, serverless inference endpoints and clusters; broad low-cost GPU catalogue with per-second billing.",
+        "GPU 포드·서버리스 추론 엔드포인트·클러스터를 제공하는 GPU 클라우드. 초 단위 과금과 폭넓은 저가 GPU 라인업이 강점."
+      ]
+    },
+    {
+      "name": "Together AI",
+      "price": "On-demand NVIDIA HGX B200 $11.00/GPU-hr; model APIs pay-per-token",
+      "free": [
+        "Serverless inference for open LLMs and image models plus GPU clusters and fine-tuning; strong on open-model token APIs.",
+        "오픈 LLM·이미지 모델 서버리스 추론에 GPU 클러스터·파인튜닝을 더한 플랫폼. 오픈 모델 토큰 API에 강함."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.together.ai/pricing",
+      "note": [
+        "Serverless inference for open LLMs and image models plus GPU clusters and fine-tuning; strong on open-model token APIs.",
+        "오픈 LLM·이미지 모델 서버리스 추론에 GPU 클러스터·파인튜닝을 더한 플랫폼. 오픈 모델 토큰 API에 강함."
+      ]
+    },
+    {
+      "name": "Fireworks AI",
+      "price": "From $0.05 / 1M input tokens (serverless, prepaid credits)",
+      "free": [
+        "Fast inference API for open LLMs, vision and image models with a serverless pay-per-token tier and dedicated deployments.",
+        "오픈 LLM·비전·이미지 모델용 고속 추론 API. 서버리스 토큰 과금과 전용 배포를 제공."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://fireworks.ai/pricing",
+      "note": [
+        "Fast inference API for open LLMs, vision and image models with a serverless pay-per-token tier and dedicated deployments.",
+        "오픈 LLM·비전·이미지 모델용 고속 추론 API. 서버리스 토큰 과금과 전용 배포를 제공."
+      ]
+    },
+    {
+      "name": "DeepInfra",
+      "price": "A100 80GB $1.49/GPU-hr; H100 $2.90; H200 $3.49; B200 $4.89; B300 $5.89",
+      "free": [
+        "Low-cost serverless LLM and media inference on owned GPUs plus dedicated GPU instances; positions itself on price per token.",
+        "자체 GPU에서 저가 서버리스 LLM·미디어 추론과 전용 GPU 인스턴스를 제공. 토큰 단가를 내세움."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://deepinfra.com/pricing",
+      "note": [
+        "Low-cost serverless LLM and media inference on owned GPUs plus dedicated GPU instances; positions itself on price per token.",
+        "자체 GPU에서 저가 서버리스 LLM·미디어 추론과 전용 GPU 인스턴스를 제공. 토큰 단가를 내세움."
+      ]
+    },
+    {
+      "name": "Novita AI",
+      "price": "Usage-based LLM tokens e.g. DeepSeek V4.1 Flash $0.30 in / $1.20 out per 1M; GLM 5.3 Flash $0.15 / $0.50",
+      "free": [
+        "Model API catalogue (image, video, LLM) plus GPU instances and Agent Sandboxes, aimed at developers building generative apps.",
+        "이미지·비디오·LLM 모델 API 카탈로그에 GPU 인스턴스·에이전트 샌드박스를 얹은 개발자용 생성 AI 플랫폼."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://novita.ai/pricing",
+      "note": [
+        "Model API catalogue (image, video, LLM) plus GPU instances and Agent Sandboxes, aimed at developers building generative apps.",
+        "이미지·비디오·LLM 모델 API 카탈로그에 GPU 인스턴스·에이전트 샌드박스를 얹은 개발자용 생성 AI 플랫폼."
+      ]
+    },
+    {
+      "name": "Modal",
+      "price": "H100 SXM5 $0.001192/sec; Starter $0/mo incl. $30 compute credits; Team $250/mo + compute",
+      "free": [
+        "Serverless compute platform for Python containers and AI inference with per-second GPU/CPU billing and free monthly compute credits.",
+        "파이썬 컨테이너·AI 추론용 서버리스 컴퓨트. GPU/CPU 초 단위 과금과 매월 무료 컴퓨트 크레딧 제공."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://modal.com/pricing",
+      "note": [
+        "Serverless compute platform for Python containers and AI inference with per-second GPU/CPU billing and free monthly compute credits.",
+        "파이썬 컨테이너·AI 추론용 서버리스 컴퓨트. GPU/CPU 초 단위 과금과 매월 무료 컴퓨트 크레딧 제공."
+      ]
+    },
+    {
+      "name": "Baseten",
+      "price": "Usage-based; Model APIs pay-per-token (e.g. GLM-5.3-Flash $0.15 in / $0.50 out per 1M tokens)",
+      "free": [
+        "Inference platform for dedicated model deployments and frontier model APIs, with training and sandboxes; popular with AI-native startups.",
+        "전용 모델 배포와 프런트티어 모델 API를 제공하는 추론 플랫폼. 트레이닝·샌드박스 포함, AI 네이티브 스타트업이 많이 사용."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.baseten.co/pricing/",
+      "note": [
+        "Inference platform for dedicated model deployments and frontier model APIs, with training and sandboxes; popular with AI-native startups.",
+        "전용 모델 배포와 프런트티어 모델 API를 제공하는 추론 플랫폼. 트레이닝·샌드박스 포함, AI 네이티브 스타트업이 많이 사용."
+      ]
+    },
+    {
+      "name": "Segmind",
+      "price": "$39/mo Starter ($50 credits), $99/mo ($99 credits), $599/mo ($599 credits); pay-as-you-go credits",
+      "free": [
+        "Generative media model API and workflow platform (image, video, LLM) with monthly credit plans on top of pay-as-you-go.",
+        "이미지·비디오·LLM 생성 모델 API와 워크플로 플랫폼. 사용량 과금 위에 월 크레딧 플랜을 판매."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.segmind.com/pricing",
+      "note": [
+        "Generative media model API and workflow platform (image, video, LLM) with monthly credit plans on top of pay-as-you-go.",
+        "이미지·비디오·LLM 생성 모델 API와 워크플로 플랫폼. 사용량 과금 위에 월 크레딧 플랜을 판매."
+      ]
+    },
+    {
+      "name": "SiliconFlow",
+      "price": "Pay-as-you-go; image tiers from $0.005/image; $1 free credits",
+      "free": [
+        "Model inference platform offering open LLMs and image/video models through a unified API, strongest in China and open-model hosting.",
+        "오픈 LLM과 이미지·비디오 모델을 단일 API로 제공하는 추론 플랫폼. 중국 시장과 오픈 모델 호스팅에 강함."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.siliconflow.com/pricing",
+      "note": [
+        "Model inference platform offering open LLMs and image/video models through a unified API, strongest in China and open-model hosting.",
+        "오픈 LLM과 이미지·비디오 모델을 단일 API로 제공하는 추론 플랫폼. 중국 시장과 오픈 모델 호스팅에 강함."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "I tested Modellix, WaveSpeed and Runware with the same ComfyUI workflows",
+        "I tested Modellix, WaveSpeed and Runware with the same ComfyUI workflows"
+      ],
+      "url": "https://www.reddit.com/r/comfyui/comments/1y6i8i3/i_tested_modellix_wavespeed_and_runware_with/",
+      "note": [
+        "Hands-on ComfyUI comparison of Modellix, WaveSpeed and Runware on nodes, pricing, speed and concurrent jobs; says Runware nodes are grouped narrowly so switching models means swapping and re-wiring nodes, and shows Runware prices for Seedream 5.5, Nano Banana 2.1, Seedance 2.5 Flash and Kling 4.0.",
+        "ComfyUI에서 Modellix, WaveSpeed, Runware를 노드 구성·가격·속도·동시 작업 기준으로 직접 비교한 글. Runware는 노드가 기능별로 잘게 나뉘어 있어 모델을 바꾸면 노드를 교체하고 다시 연결해야 한다고 지적하고, Seedream 5.5·Nano Banana 2.1·Seedance 2.5 Flash·Kling 4.0의 Runware 가격을 표로 정리했다."
+      ]
+    },
+    {
+      "title": [
+        "We partnered with Runware to serve open-source models (gpt-oss-120b, DeepSeek V4, Kimi K2.6, GLM 5.2) 30% off for the first 30 days",
+        "We partnered with Runware to serve open-source models (gpt-oss-120b, DeepSeek V4, Kimi K2.6, GLM 5.2) 30% off for the first 30 days"
+      ],
+      "url": "https://www.reddit.com/r/LLMDevs/comments/1v8dcje/we_partnered_with_runware_to_serve_opensource/",
+      "note": [
+        "r/LLMDevs post announcing an open-source LLM partnership with Runware (captured with a relative \"3mo ago\" label, exact date not shown); commenters ask why the gateway listing says Runware logs prompts and whether it self-hosts models such as Gemini.",
+        "한 LLM 게이트웨이가 Runware와의 오픈소스 모델 제휴(첫 30일 30% 할인)를 알린 r/LLMDevs 글. 캡처 시점에 \"3개월 전\"으로만 표시돼 정확한 날짜는 없음. 댓글에서 Runware가 프롬프트를 로그한다는 표기와 Gemini 같은 모델을 직접 호스팅하는지 묻는 논쟁이 있었다."
+      ]
+    },
+    {
+      "title": [
+        "Are you running everything inside one AI platform or mixing tools?",
+        "Are you running everything inside one AI platform or mixing tools?"
+      ],
+      "url": "https://www.reddit.com/r/aitubers/comments/1r2r6ss/are_you_running_everything_inside_one_ai_platform/",
+      "note": [
+        "Commenter says Runware is their main image-generation platform and cites Z-Image Turbo at $0.003 per image for quality/price balance and FLUX dev for realistic work (relative \"6mo ago\" label; exact date not shown).",
+        "한 댓글 작성자가 Runware를 주력 이미지 생성 플랫폼으로 쓴다고 답하며, 가격 대비 품질이 좋은 Z-Image Turbo(장당 0.003달러)와 실사용으로는 FLUX dev를 언급했다. 캡처 시점에 \"6개월 전\"으로만 표시돼 정확한 날짜는 없음."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/runware",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "X (Twitter)",
+      "url": "https://x.com/runware",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/runware",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@RunwareAI",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Discord",
+      "url": "https://discord.gg/runware",
+      "kind": [
+        "Community",
+        "커뮤니티"
+      ]
+    },
+    {
+      "name": "G2 (runware ai)",
+      "url": "https://www.g2.com/products/runware-ai/reviews",
+      "kind": [
+        "Review profile",
+        "리뷰 프로필"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "$2 credit offer on launch landing pages",
+        "런치 랜딩에 2달러 크레딧 제안"
+      ],
+      "body": [
+        "Runware's pricing FAQ says new users who sign up with a business email receive $2 in free credits, but the offer sits inside the FAQ instead of leading any landing page.",
+        "Runware 가격 FAQ에 따르면 비즈니스 이메일로 가입한 신규 사용자에게 2달러 무료 크레딧을 주지만, 이 혜택은 랜딩 페이지가 아니라 FAQ 안에만 있습니다."
+      ],
+      "hypothesis": [
+        "Leading a launch page with the $2 credit and a one-command curl lifts the signup to first API call rate.",
+        "런치 페이지 첫 화면에 2달러 크레딧과 한 줄 명령어를 내세우면 가입에서 첫 API 호출로 가는 비율이 올라갑니다."
+      ],
+      "test": [
+        "50/50 split on two model launch landing pages for 14 days, at least 1,500 sessions per arm.",
+        "모델 런치 랜딩 페이지 두 곳에서 14일간 50대 50으로 나눠 테스트하고, 군당 최소 1,500세션을 모읍니다."
+      ],
+      "kpi": [
+        "First API call rate +15% vs control",
+        "첫 API 호출률 대조군 대비 15% 상승"
+      ],
+      "guardrail": [
+        "Bounce rate stays at or below 40%",
+        "이탈률 40% 이하 유지"
+      ],
+      "evidence": {
+        "audit": [
+          "pricing-free-credit"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "free credits"
+        ],
+        "pages": [
+          0,
+          1
+        ],
+        "keywords": 4,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Runware vs fal.ai comparison page",
+        "Runware vs fal.ai 비교 페이지"
+      ],
+      "body": [
+        "Vaneform's keyword sample puts fal ai at about 137.33K monthly searches and replicate at 74.23K, while Runware's estimated visits from those terms are 6.67K and 3.41K. Google autocomplete returns runware vs fal, runware vs replicate and runware vs runpod.",
+        "Vaneform 키워드 샘플에서 fal ai는 월 약 137.33K회, replicate는 74.23K회 검색되지만 Runware가 그 검색어에서 얻는 유입은 6.67K와 3.41K 수준입니다. 구글 자동완성에는 runware vs fal, runware vs replicate, runware vs runpod가 나옵니다."
+      ],
+      "hypothesis": [
+        "A comparison page leading with per-generation price and latency proof converts switcher searches into signups.",
+        "생성당 가격과 지연 시간 근거를 앞세운 비교 페이지는 갈아타려는 검색을 가입으로 바꿉니다."
+      ],
+      "test": [
+        "Ship compare pages for fal.ai, Replicate and Runpod; A/B the hero between a price table and a speed benchmark for 14 days, 1,000 sessions per arm.",
+        "fal.ai·Replicate·Runpod 비교 페이지를 만들고, 14일간 첫 화면을 가격표와 속도 벤치마크로 나눠 군당 1,000세션을 모아 테스트합니다."
+      ],
+      "kpi": [
+        "Compare page signup CTR +20%",
+        "비교 페이지 가입 CTR 20% 상승"
+      ],
+      "guardrail": [
+        "Bounce rate at or below 45%",
+        "이탈률 45% 이하"
+      ],
+      "evidence": {
+        "audit": [
+          "competitor-compare-missing"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "comparison"
+        ],
+        "pages": [
+          2,
+          3
+        ],
+        "keywords": 5,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Fit-tiered onboarding email test",
+        "적합도별 온보딩 이메일 테스트"
+      ],
+      "body": [
+        "The posting says email, nurture and lifecycle are built from scratch, and success means more ideal-customer companies reaching their first API call. One generic onboarding sequence cannot speak to a solo developer and an enterprise team at once.",
+        "채용 공고는 이메일·너처·라이프사이클을 처음부터 만들어야 한다고 말하고, 성공 기준은 이상적 고객사가 첫 API 호출에 도달하는 것입니다. 하나의 획일적인 온보딩으로는 개인 개발자와 엔터프라이즈 팀을 동시에 설득할 수 없습니다."
+      ],
+      "hypothesis": [
+        "Top-fit signups who get a tier-specific email with a short first-call checklist reach their first API call sooner than with the generic sequence.",
+        "상위 적합도 가입자가 첫 호출 체크리스트가 담긴 등급별 이메일을 받으면 일반 시퀀스보다 첫 API 호출에 더 빨리 도달합니다."
+      ],
+      "test": [
+        "50/50 test on new signups scored in the top fit tier for 14 days; control gets the generic onboarding, variant gets the tier-specific sequence.",
+        "상위 적합도로 점수화된 신규 가입자를 14일간 50대 50으로 나눠, 대조군은 일반 온보딩, 실험군은 등급별 시퀀스를 받습니다."
+      ],
+      "kpi": [
+        "First API call within 7 days +20% for the top tier",
+        "상위 등급 7일 내 첫 API 호출률 20% 상승"
+      ],
+      "guardrail": [
+        "Unsubscribe rate does not rise above 0.5%",
+        "수신 거부율 0.5% 초과 금지"
+      ],
+      "evidence": {
+        "audit": [
+          "onboarding-generic"
+        ],
+        "reviewTopics": [
+          "onboarding",
+          "email"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 2,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Launch email subject line test",
+        "런치 이메일 제목 테스트"
+      ],
+      "body": [
+        "Runware ships new models every week and the blog already publishes a monthly What's new roundup, so there is a steady stream of launch stories. Which subject line gets developers to open is still untested.",
+        "Runware는 매주 새 모델을 내고 블로그에는 월간 업데이트 글이 이미 있어 런치 소재가 꾸준합니다. 어떤 제목이 개발자의 클릭을 부르는지는 아직 검증되지 않았습니다."
+      ],
+      "hypothesis": [
+        "Subject lines that name the model and one outcome beat generic roundup subjects.",
+        "모델 이름과 얻는 결과 하나를 담은 제목이 일반적인 라운드업 제목보다 더 잘 열립니다."
+      ],
+      "test": [
+        "Alternate two subject lines across four weekly sends, half the list each for 14 days, at least 2,000 recipients per arm.",
+        "4주간 주간 발송에서 두 제목을 번갈아 절반씩 보내고, 14일간 군당 최소 2,000명을 모아 비교합니다."
+      ],
+      "kpi": [
+        "Open rate +10% and click rate +15%",
+        "오픈율 10%, 클릭률 15% 상승"
+      ],
+      "guardrail": [
+        "Unsubscribe rate flat or lower",
+        "수신 거부율 유지 또는 감소"
+      ],
+      "evidence": {
+        "audit": [
+          "lifecycle-from-scratch"
+        ],
+        "reviewTopics": [
+          "email",
+          "newsletter"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": false
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Win back dormant accounts with a model drop",
+        "새 모델로 휴면 계정 되살리기"
+      ],
+      "body": [
+        "The Runware homepage is running 70% off Wan3.0 Standard and 50% off Wan3.0 Prime, and the pricing FAQ offers $2 in credits to business-email signups. Dormant accounts have no concrete reason to log back in.",
+        "Runware 홈페이지는 Wan3.0 Standard 70% 할인과 Wan3.0 Prime 50% 할인을 진행 중이고, 가격 FAQ는 비즈니스 이메일 가입자에게 2달러 크레딧을 줍니다. 휴면 계정이 다시 로그인할 구체적 이유가 없는 상태입니다."
+      ],
+      "hypothesis": [
+        "A short win-back email anchored on one new model and an active discount reactivates more dormant accounts than a generic check-in.",
+        "새 모델 하나와 진행 중인 할인을 앞세운 짧은 재활성화 메일이 일반적인 안부 메일보다 더 많은 휴면 계정을 되살립니다."
+      ],
+      "test": [
+        "Split the dormant segment 50/50 into a send and a holdout for three weeks and compare new API calls and paid usage.",
+        "휴면 세그먼트를 3주간 발송군과 홀드아웃군으로 50대 50 나눠 새 API 호출과 유료 사용을 비교합니다."
+      ],
+      "kpi": [
+        "Reactivated accounts 2x the holdout",
+        "재활성화 계정 홀드아웃 대비 2배"
+      ],
+      "guardrail": [
+        "No more than one send per dormant account per month",
+        "휴면 계정당 월 1회 이하 발송"
+      ],
+      "evidence": {
+        "audit": [
+          "dormant-no-trigger"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "promotion"
+        ],
+        "pages": [
+          4
+        ],
+        "keywords": 4,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Cost savings proof on paid landing pages",
+        "유료 랜딩에 비용 절감 근거 전면 배치"
+      ],
+      "body": [
+        "Runware's homepage claims up to 10x lower cost per generation than published market rates, says RTX PRO 6000 serverless saves $1.99 per hour versus $3.00 to $4.00 elsewhere, and its calculator shows 100K microsoft-trellis-2 assets at $5,950 versus $30,000 for a competitor. Paid landing pages do not lead with this proof.",
+        "Runware 홈페이지는 시장 공시가 대비 생성당 최대 10배 저렴하다고 주장하고, RTX PRO 6000 서버리스가 시간당 1.99달러로 다른 곳의 3~4달러보다 저렴하다고 밝히며, 계산기는 microsoft-trellis-2 자산 10만 개를 경쟁사 30,000달러 대비 5,950달러로 보여 줍니다. 유료 랜딩 페이지는 이 근거를 앞세우지 않습니다."
+      ],
+      "hypothesis": [
+        "Leading paid landing pages with the savings calculator or a side-by-side rate beats a feature-led hero for signup CTA clicks.",
+        "유료 랜딩 페이지 첫 화면에 절감 계산기나 나란히 놓은 단가를 내세우면 기능 중심 첫 화면보다 가입 CTA 클릭이 많아집니다."
+      ],
+      "test": [
+        "50/50 on two paid search landing pages for 14 days, at least 1,200 sessions per arm.",
+        "유료 검색 랜딩 페이지 두 곳에서 14일간 50대 50으로 테스트하고 군당 최소 1,200세션을 모읍니다."
+      ],
+      "kpi": [
+        "Signup CTA click rate +15%",
+        "가입 CTA 클릭률 15% 상승"
+      ],
+      "guardrail": [
+        "Bounce rate at or below 40%",
+        "이탈률 40% 이하"
+      ],
+      "evidence": {
+        "audit": [
+          "paid-landing-feature-led"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "cost savings"
+        ],
+        "pages": [
+          1,
+          5
+        ],
+        "keywords": 5,
+        "competitors": true,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "runware|runware ai|runware api|runware\\.ai"
+    },
+    {
+      "id": "competitors",
+      "name": [
+        "Competitors & alternatives",
+        "경쟁사·대안"
+      ],
+      "color": "#b45309",
+      "match": "fal ai|fal\\.ai|\\bfal\\b|replicate|runpod|openrouter|modal|runway|kling|nano banana|seedream|vs|alternative|competitor"
+    },
+    {
+      "id": "pricing",
+      "name": [
+        "Pricing & credits",
+        "가격·크레딧"
+      ],
+      "color": "#0e7490",
+      "match": "pric|cost|cheap|free|credit|discount|sale|coupon|무료|가격|비용"
+    },
+    {
+      "id": "api-inference",
+      "name": [
+        "API & inference",
+        "API·추론"
+      ],
+      "color": "#4f46e5",
+      "match": "api|inference|sdk|endpoint|latency|serverless|image generation|video generation|text to image|llm|audio|3d"
+    },
+    {
+      "id": "models",
+      "name": [
+        "Models & launches",
+        "모델·런치"
+      ],
+      "color": "#be185d",
+      "match": "flux|sdxl|qwen|wan|kling|seedream|seedance|gemini|gpt|llama|kimi|minimax|model|모델"
+    },
+    {
+      "id": "gpu-compute",
+      "name": [
+        "GPU & compute",
+        "GPU·컴퓨트"
+      ],
+      "color": "#9333ea",
+      "match": "gpu|h100|b200|gb300|rtx|compute|cluster|data center|bare metal|pod"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#64748b",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "competitors",
+    "pricing",
+    "api-inference",
+    "models",
+    "gpu-compute",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

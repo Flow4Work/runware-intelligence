@@ -1,0 +1,85 @@
+{
+  "collectedAt": "2026-12-26",
+  "source": "Google Trends",
+  "sourceUrl": "https://trends.google.com/trends/explore",
+  "geo": "Worldwide",
+  "title": {
+    "en": "Emerging AI Builder Demand",
+    "ko": "떠오르는 AI 빌더 수요"
+  },
+  "window": {
+    "last": [
+      "2026-11-26",
+      "2026-12-25"
+    ],
+    "prev": [
+      "2026-10-27",
+      "2026-11-25"
+    ]
+  },
+  "metric": "Google Trends search interest index (each query's 60-day peak = 100), 30-day average",
+  "metricKo": "구글 트렌드 검색 관심도 지수(키워드별 최근 60일 최고치=100), 30일 평균",
+  "tested": 165,
+  "fields": [
+    {
+      "id": "field-1",
+      "query": "ai sales agents",
+      "en": "AI sales agents",
+      "ko": "AI 세일즈 에이전트",
+      "shortEn": "AI sales agents",
+      "shortKo": "AI 세일즈 에이전트",
+      "prev": 26.7,
+      "last": 64.7,
+      "growth": 142.3,
+      "breakout": false
+    },
+    {
+      "id": "field-2",
+      "query": "nano banana",
+      "en": "Nano Banana (image model)",
+      "ko": "나노 바나나 (이미지 모델)",
+      "shortEn": "Nano Banana",
+      "shortKo": "나노 바나나",
+      "prev": 28.5,
+      "last": 36.9,
+      "growth": 29.5,
+      "breakout": false
+    },
+    {
+      "id": "field-3",
+      "query": "ai saas",
+      "en": "AI SaaS",
+      "ko": "AI SaaS",
+      "shortEn": "AI SaaS",
+      "shortKo": "AI SaaS",
+      "prev": 53.4,
+      "last": 64.2,
+      "growth": 20.2,
+      "breakout": false
+    },
+    {
+      "id": "field-4",
+      "query": "ai agents",
+      "en": "AI agents",
+      "ko": "AI 에이전트",
+      "shortEn": "AI agents",
+      "shortKo": "AI 에이전트",
+      "prev": 55,
+      "last": 62.2,
+      "growth": 13.1,
+      "breakout": false
+    },
+    {
+      "id": "field-5",
+      "query": "ai coding agents",
+      "en": "AI coding agents",
+      "ko": "AI 코딩 에이전트",
+      "shortEn": "AI coding agents",
+      "shortKo": "AI 코딩 에이전트",
+      "prev": 63,
+      "last": 67.5,
+      "growth": 7.1,
+      "breakout": false
+    }
+  ]
+}

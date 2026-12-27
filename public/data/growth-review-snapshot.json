@@ -1,0 +1,111 @@
+{
+  "checkedAt": "2026-12-26",
+  "ratings": [
+    {
+      "companyId": "runware",
+      "company": "Runware",
+      "platform": "G2",
+      "rating": 4.5,
+      "reviewCount": 5,
+      "url": "https://www.g2.com/products/runware-ai/reviews",
+      "collectedAt": "2026-12-26",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 40,
+        "5": 60
+      }
+    },
+    {
+      "companyId": "runware",
+      "company": "Runware",
+      "platform": "Futurepedia",
+      "rating": 4.3,
+      "reviewCount": 0,
+      "url": "https://www.futurepedia.io/tool/runware",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "companyId": "runware",
+      "company": "Runware",
+      "platform": "FeaturedCustomers",
+      "rating": 4.8,
+      "reviewCount": 172,
+      "url": "https://www.featuredcustomers.com/vendor/runware",
+      "collectedAt": "2026-12-26"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "anchorterminal-runware-2026-12-05",
+      "topic": "reliability",
+      "url": "https://www.anchorterminal.com/tools/runware",
+      "rating": 4,
+      "titleI18n": [
+        "Runware review (2026): pricing, alternatives and grade B",
+        "Runware 리뷰(2026): 가격, 대안, 그리고 B 등급"
+      ],
+      "summary": [
+        "AnchorTerminal grades Runware 69.3/100 (B) and lists as weaknesses that API keys have no scopes, no organisation rate limit number is published, 21 status-page incidents occurred between 9 Sep and 1 Dec 2026 (including a multi-model outage on 18 Nov and a 15-hour FLUX.3 Klein stall on 30 Nov), there is no SLA without dedicated capacity, and 22 models left the catalogue without notice.",
+        "AnchorTerminal은 Runware에 100점 만점에 69.3점(B)을 줬다. 약점으로 API 키에 스코프가 없다는 점, 조직 레이트리밋 수치가 공개되지 않은 점, 2026년 9월 9일~12월 1일 사이 상태 페이지에 21건의 장애가 있었다는 점(11월 18일 멀티모델 장애, 11월 30일 FLUX.3 Klein 15시간 지연 포함), 전용 용량 없이는 SLA가 없다는 점, 22개 모델이 공지 없이 카탈로그에서 빠졌다는 점을 들었다."
+      ]
+    },
+    {
+      "id": "techpilot-runware-2026-11-23",
+      "topic": "value",
+      "url": "https://techpilot.ai/tools/runware",
+      "rating": 4,
+      "titleI18n": [
+        "Runware Review: AI API Pricing and Models",
+        "Runware 리뷰: AI API 가격과 모델"
+      ],
+      "summary": [
+        "TechPilot scores Runware 8.1/10 (converted here to 4/5) for one API to 425 priced models and low per-image prices, but notes it is built for developers only, gives just $2 free credit, prices vary by settings and the catalogue changes often.",
+        "TechPilot은 425개 가격 공개 모델을 하나의 API로 쓰는 점과 낮은 이미지 단가를 들어 10점 만점에 8.1점(여기서는 5점 만점 4점으로 환산)을 줬다. 다만 개발자 전용이라 점, 무료 크레딧이 2달러뿐인 점, 설정에 따라 가격이 달라지고 카탈로그가 자주 바뀌는 점은 아쉬움으로 꼽았다."
+      ]
+    },
+    {
+      "id": "digitalizelife-runware-2026-09-05",
+      "topic": "pricing",
+      "url": "https://www.digitalizelife.com/tool-profile/runware",
+      "rating": 4,
+      "titleI18n": [
+        "Runware | Pricing, Features & Alternatives",
+        "Runware | 가격, 기능, 대안"
+      ],
+      "summary": [
+        "DigitalizeLife rates Runware 3.5/5, liking the many image, video, audio, 3D and language models behind one pay-as-you-go API but saying it is not aimed at casual users and that model-by-model pricing needs attention to keep costs under control.",
+        "DigitalizeLife는 Runware에 5점 만점에 3.5점을 줬다. 이미지·비디오·오디오·3D·언어 모델을 구독 없이 종량제 API 하나로 쓰는 점은 좋다고 봤으나, 일반 사용자용이 아니고 모델별 요금이 달라 비용 관리를 위해 신경 써야 한다고 지적했다."
+      ]
+    },
+    {
+      "id": "deploycue-runware-2026-09-28",
+      "topic": "support",
+      "url": "https://deploycue.com/providers/runware/review",
+      "rating": 4,
+      "titleI18n": [
+        "Runware Review",
+        "Runware 리뷰"
+      ],
+      "summary": [
+        "DeployCue ranks Runware No. 26 of 44 cloud GPU providers at 7.0/10 (converted to 3.5/5), praising the single console but flagging that support runs only on email, help centre and community, and that compute is listed in only three locations.",
+        "DeployCue는 Runware를 클라우드 GPU 제공자 44곳 중 26위, 10점 만점에 7.0점(5점 만점 3.5점으로 환산)으로 평가했다. 콘솔 하나로 GPU와 LLM API를 쓰는 점은 좋지만, 지원이 이메일·헬프센터·커뮤니티뿐이고 컴퓨트 리전이 3곳에 불과하다고 짚었다."
+      ]
+    },
+    {
+      "id": "futurepedia-runware-2026-11-16",
+      "topic": "support",
+      "url": "https://www.futurepedia.io/tool/runware",
+      "rating": 4,
+      "titleI18n": [
+        "Runware AI Reviews: Use Cases, Pricing & Alternatives",
+        "Runware AI 리뷰: 활용 사례, 가격, 대안"
+      ],
+      "summary": [
+        "Futurepedia gives Runware 4.3/5 (features 4.6, speed 4.5, value 4.4, accuracy 4.4, ease of use 4.0, support 3.9) and lists cons of developer-only setup, variable usage costs and third-party model availability limits.",
+        "Futurepedia는 Runware에 5점 만점에 4.3점(기능 4.6, 속도 4.5, 가성비 4.4, 정확도 4.4, 사용 편의 4.0, 지원 3.9)을 줬다. 단점으로는 개발자 중심 설정, 사용량에 따라 달라지는 비용, 서드파티 모델의 가용성 제약을 들었다."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "reviews": [
+    {
+      "id": "anchorterminal-runware-2026-12-05",
+      "companyId": "runware",
+      "company": "Runware",
+      "platform": "AnchorTerminal (editorial review)",
+      "rating": 4,
+      "date": "2026-12-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Runware review (2026): pricing, alternatives and grade B",
+      "titleI18n": [
+        "Runware review (2026): pricing, alternatives and grade B",
+        "Runware 리뷰(2026): 가격, 대안, 그리고 B 등급"
+      ],
+      "summary": [
+        "AnchorTerminal grades Runware 69.3/100 (B) and lists as weaknesses that API keys have no scopes, no organisation rate limit number is published, 21 status-page incidents occurred between 9 Sep and 1 Dec 2026 (including a multi-model outage on 18 Nov and a 15-hour FLUX.3 Klein stall on 30 Nov), there is no SLA without dedicated capacity, and 22 models left the catalogue without notice.",
+        "AnchorTerminal은 Runware에 100점 만점에 69.3점(B)을 줬다. 약점으로 API 키에 스코프가 없다는 점, 조직 레이트리밋 수치가 공개되지 않은 점, 2026년 9월 9일~12월 1일 사이 상태 페이지에 21건의 장애가 있었다는 점(11월 18일 멀티모델 장애, 11월 30일 FLUX.3 Klein 15시간 지연 포함), 전용 용량 없이는 SLA가 없다는 점, 22개 모델이 공지 없이 카탈로그에서 빠졌다는 점을 들었다."
+      ],
+      "text": "AnchorTerminal grades Runware 69.3/100 (B) and lists as weaknesses that API keys have no scopes, no organisation rate limit number is published, 21 status-page incidents occurred between 9 Sep and 1 Dec 2026 (including a multi-model outage on 18 Nov and a 15-hour FLUX.3 Klein stall on 30 Nov), there is no SLA without dedicated capacity, and 22 models left the catalogue without notice.",
+      "topic": "reliability",
+      "url": "https://www.anchorterminal.com/tools/runware",
+      "listingUrl": "https://www.anchorterminal.com/tools/runware",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "techpilot-runware-2026-11-23",
+      "companyId": "runware",
+      "company": "Runware",
+      "platform": "TechPilot.ai (editorial review)",
+      "rating": 4,
+      "date": "2026-11-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Runware Review: AI API Pricing and Models",
+      "titleI18n": [
+        "Runware Review: AI API Pricing and Models",
+        "Runware 리뷰: AI API 가격과 모델"
+      ],
+      "summary": [
+        "TechPilot scores Runware 8.1/10 (converted here to 4/5) for one API to 425 priced models and low per-image prices, but notes it is built for developers only, gives just $2 free credit, prices vary by settings and the catalogue changes often.",
+        "TechPilot은 425개 가격 공개 모델을 하나의 API로 쓰는 점과 낮은 이미지 단가를 들어 10점 만점에 8.1점(여기서는 5점 만점 4점으로 환산)을 줬다. 다만 개발자 전용이라 점, 무료 크레딧이 2달러뿐인 점, 설정에 따라 가격이 달라지고 카탈로그가 자주 바뀌는 점은 아쉬움으로 꼽았다."
+      ],
+      "text": "TechPilot scores Runware 8.1/10 (converted here to 4/5) for one API to 425 priced models and low per-image prices, but notes it is built for developers only, gives just $2 free credit, prices vary by settings and the catalogue changes often.",
+      "topic": "value",
+      "url": "https://techpilot.ai/tools/runware",
+      "listingUrl": "https://techpilot.ai/tools/runware",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "digitalizelife-runware-2026-09-05",
+      "companyId": "runware",
+      "company": "Runware",
+      "platform": "DigitalizeLife",
+      "rating": 4,
+      "date": "2026-09-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Runware | Pricing, Features & Alternatives",
+      "titleI18n": [
+        "Runware | Pricing, Features & Alternatives",
+        "Runware | 가격, 기능, 대안"
+      ],
+      "summary": [
+        "DigitalizeLife rates Runware 3.5/5, liking the many image, video, audio, 3D and language models behind one pay-as-you-go API but saying it is not aimed at casual users and that model-by-model pricing needs attention to keep costs under control.",
+        "DigitalizeLife는 Runware에 5점 만점에 3.5점을 줬다. 이미지·비디오·오디오·3D·언어 모델을 구독 없이 종량제 API 하나로 쓰는 점은 좋다고 봤으나, 일반 사용자용이 아니고 모델별 요금이 달라 비용 관리를 위해 신경 써야 한다고 지적했다."
+      ],
+      "text": "DigitalizeLife rates Runware 3.5/5, liking the many image, video, audio, 3D and language models behind one pay-as-you-go API but saying it is not aimed at casual users and that model-by-model pricing needs attention to keep costs under control.",
+      "topic": "pricing",
+      "url": "https://www.digitalizelife.com/tool-profile/runware",
+      "listingUrl": "https://www.digitalizelife.com/tool-profile/runware",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "deploycue-runware-2026-09-28",
+      "companyId": "runware",
+      "company": "Runware",
+      "platform": "DeployCue (editorial review)",
+      "rating": 4,
+      "date": "2026-09-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Runware Review",
+      "titleI18n": [
+        "Runware Review",
+        "Runware 리뷰"
+      ],
+      "summary": [
+        "DeployCue ranks Runware No. 26 of 44 cloud GPU providers at 7.0/10 (converted to 3.5/5), praising the single console but flagging that support runs only on email, help centre and community, and that compute is listed in only three locations.",
+        "DeployCue는 Runware를 클라우드 GPU 제공자 44곳 중 26위, 10점 만점에 7.0점(5점 만점 3.5점으로 환산)으로 평가했다. 콘솔 하나로 GPU와 LLM API를 쓰는 점은 좋지만, 지원이 이메일·헬프센터·커뮤니티뿐이고 컴퓨트 리전이 3곳에 불과하다고 짚었다."
+      ],
+      "text": "DeployCue ranks Runware No. 26 of 44 cloud GPU providers at 7.0/10 (converted to 3.5/5), praising the single console but flagging that support runs only on email, help centre and community, and that compute is listed in only three locations.",
+      "topic": "support",
+      "url": "https://deploycue.com/providers/runware/review",
+      "listingUrl": "https://deploycue.com/providers/runware/review",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "futurepedia-runware-2026-11-16",
+      "companyId": "runware",
+      "company": "Runware",
+      "platform": "Futurepedia",
+      "rating": 4,
+      "date": "2026-11-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Runware AI Reviews: Use Cases, Pricing & Alternatives",
+      "titleI18n": [
+        "Runware AI Reviews: Use Cases, Pricing & Alternatives",
+        "Runware AI 리뷰: 활용 사례, 가격, 대안"
+      ],
+      "summary": [
+        "Futurepedia gives Runware 4.3/5 (features 4.6, speed 4.5, value 4.4, accuracy 4.4, ease of use 4.0, support 3.9) and lists cons of developer-only setup, variable usage costs and third-party model availability limits.",
+        "Futurepedia는 Runware에 5점 만점에 4.3점(기능 4.6, 속도 4.5, 가성비 4.4, 정확도 4.4, 사용 편의 4.0, 지원 3.9)을 줬다. 단점으로는 개발자 중심 설정, 사용량에 따라 달라지는 비용, 서드파티 모델의 가용성 제약을 들었다."
+      ],
+      "text": "Futurepedia gives Runware 4.3/5 (features 4.6, speed 4.5, value 4.4, accuracy 4.4, ease of use 4.0, support 3.9) and lists cons of developer-only setup, variable usage costs and third-party model availability limits.",
+      "topic": "support",
+      "url": "https://www.futurepedia.io/tool/runware",
+      "listingUrl": "https://www.futurepedia.io/tool/runware",
+      "collectedAt": "2026-12-26"
+    }
+  ],
+  "ratings": [
+    {
+      "companyId": "runware",
+      "company": "Runware",
+      "platform": "G2",
+      "rating": 4.5,
+      "reviewCount": 5,
+      "url": "https://www.g2.com/products/runware-ai/reviews",
+      "collectedAt": "2026-12-26",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 40,
+        "5": 60
+      },
+      "notes": "G2 lists the product as \"runware ai\" (claimed). Page last updated Nov 27, 2026: 4.5/5 from 5 reviews, \"2 reviews in the last 12 months\"; both recent reviews shown are dated Feb 24 and Apr 10, 2026 (before the window). G2 pros/cons summary: Easy Developer Integration (4), Fast Image Generation (3), Technical Prompting Required (2)."
+    },
+    {
+      "companyId": "runware",
+      "company": "Runware",
+      "platform": "Futurepedia",
+      "rating": 4.3,
+      "reviewCount": 0,
+      "url": "https://www.futurepedia.io/tool/runware",
+      "collectedAt": "2026-12-26",
+      "notes": "Futurepedia page updated Nov 16, 2026 shows 4.3/5 with sub-scores accuracy 4.4, ease of use 4.0, features 4.6, speed 4.5, support 3.9, value 4.4; no public review count shown."
+    },
+    {
+      "companyId": "runware",
+      "company": "Runware",
+      "platform": "FeaturedCustomers",
+      "rating": 4.8,
+      "reviewCount": 172,
+      "url": "https://www.featuredcustomers.com/vendor/runware",
+      "collectedAt": "2026-12-26",
+      "notes": "Search snippet: \"Customer Rating Review Score based on 172 reference ratings\", 4.8/5.0, 3 testimonials and 4 case studies. Page itself returned HTTP 429 on direct fetch; numbers come from the indexed snippet."
+    }
+  ],
+  "feedback": [],
+  "checkedAt": "2026-12-26",
+  "officialSources": [
+    {
+      "url": "https://runware.ai/pricing",
+      "type": "official website"
+    },
+    {
+      "url": "https://jobs.workable.com/view/rGgBDZ9GnNL743MoT9HFnv/remote-growth-marketing-manager-in-netherlands-at-runware",
+      "type": "job description"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "g2-runpod-13734802",
+      "companyId": "runpod",
+      "company": "RunPod",
+      "platform": "G2",
+      "rating": 5,
+      "date": "2026-10-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Hard projects needing large compute power",
+      "titleI18n": [
+        "Hard projects needing large compute power",
+        "대규모 연산이 필요한 힘든 프로젝트에 적합"
+      ],
+      "summary": [
+        "Verified user in Computer Software (small business) praises access to large amounts of compute but dislikes that GPUs can drop off at any point when someone else is no longer running them.",
+        "컴퓨터 소프트웨어 업계 소규모 사업체의 인증 사용자는 대규모 컴퓨트를 바로 쓸 수 있는 점을 칭찬하면서도, 다른 사람이 쓰지 않게 되는 순간 GPU가 언제든 사라질 수 있는 점을 단점으로 꼽았다."
+      ],
+      "text": "Verified user in Computer Software (small business) praises access to large amounts of compute but dislikes that GPUs can drop off at any point when someone else is no longer running them.",
+      "topic": "reliability",
+      "url": "https://www.g2.com/products/runpod/reviews/runpod-review-13734802",
+      "listingUrl": "https://www.g2.com/products/runpod/reviews/runpod-review-13734802",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "g2-runpod-13892726",
+      "companyId": "runpod",
+      "company": "RunPod",
+      "platform": "G2",
+      "rating": 5,
+      "date": "2026-10-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Excellent Product - Could not work without it",
+      "titleI18n": [
+        "Excellent Product - Could not work without it",
+        "훌륭한 제품, 없으면 일을 못 해요"
+      ],
+      "summary": [
+        "Verified user in Animation (small business) calls Runpod easy to use and administer, with the only drawback being that the pods they use sometimes run out of stock.",
+        "애니메이션 업계 소규모 사업체의 인증 사용자는 Runpod가 쉽고 관리가 간단하다고 평가했고, 유일한 단점은 자주 쓰는 포드가 가끔 품절된다는 점이라고 했다."
+      ],
+      "text": "Verified user in Animation (small business) calls Runpod easy to use and administer, with the only drawback being that the pods they use sometimes run out of stock.",
+      "topic": "reliability",
+      "url": "https://www.g2.com/products/runpod/reviews/runpod-review-13892726",
+      "listingUrl": "https://www.g2.com/products/runpod/reviews/runpod-review-13892726",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "g2-runpod-2026-10-15",
+      "companyId": "runpod",
+      "company": "RunPod",
+      "platform": "G2",
+      "rating": 4,
+      "date": "2026-10-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Powerful and Configurable GPUs, Despite Unstable Rates and Speeds",
+      "titleI18n": [
+        "Powerful and Configurable GPUs, Despite Unstable Rates and Speeds",
+        "강력하고 설정 자유로운 GPU, 다만 불안정한 속도와 요금"
+      ],
+      "summary": [
+        "Verified small-business reviewer reports inconsistent network speeds (image downloads of 2 to 5+ minutes), crashes during download, a surprise pod price rise from $2 to $2.49, expensive storage and support that did not always seem aware of problems the status page did not show.",
+        "인증된 소규모 사업체 리뷰어는 네트워크 속도가 들쭉날쭉하고(이미지 다운로드에 2~5분 이상), 다운로드 중 크래시가 나며, 포드 요금이 2달러에서 2.49달러로 갑자기 오르고, 스토리지가 비싸고, 상태 페이지에 안 뜨는 문제를 지원팀이 항상 인지하지 못한다고 전했다."
+      ],
+      "text": "Verified small-business reviewer reports inconsistent network speeds (image downloads of 2 to 5+ minutes), crashes during download, a surprise pod price rise from $2 to $2.49, expensive storage and support that did not always seem aware of problems the status page did not show.",
+      "topic": "pricing",
+      "url": "https://www.g2.com/products/runpod/reviews?page=4&qs=pros-and-cons",
+      "listingUrl": "https://www.g2.com/products/runpod/reviews?page=4&qs=pros-and-cons",
+      "collectedAt": "2026-12-26"
+    },
+    {
+      "id": "g2-replicate-2026-07-21-syeds",
+      "companyId": "replicate",
+      "company": "Replicate",
+      "platform": "G2",
+      "rating": 4,
+      "date": "2026-07-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Provides a Clear, Exact Process Outline",
+      "titleI18n": [
+        "Provides a Clear, Exact Process Outline",
+        "명확하고 정확한 과정 개요를 제공"
+      ],
+      "summary": [
+        "Mid-market internal data analytics reviewer rates Replicate 4/5 and says the only thing they dislike is the background and format filter.",
+        "중견기업 내부 데이터 분석 리뷰어는 Replicate에 5점 만점에 4점을 주며, 아쉬운 점은 배경 및 형식 필터뿐이라고 말했다."
+      ],
+      "text": "Mid-market internal data analytics reviewer rates Replicate 4/5 and says the only thing they dislike is the background and format filter.",
+      "topic": "other",
+      "url": "https://www.g2.com/products/cloudflare-inc-replicate/reviews?page=3",
+      "listingUrl": "https://www.g2.com/products/cloudflare-inc-replicate/reviews?page=3",
+      "collectedAt": "2026-12-26"
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "fal",
+      "company": "fal (fal.ai)",
+      "platform": "G2",
+      "rating": 4.3,
+      "reviewCount": 48,
+      "url": "https://www.g2.com/products/fal-fal/reviews",
+      "collectedAt": "2026-12-26",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 4,
+        "4": 35,
+        "5": 60
+      },
+      "notes": "G2 page last updated Nov 27, 2026; 47 reviews in last 12 months. G2 summary: wide model selection and fast generation, but estimating costs takes extra research."
+    },
+    {
+      "companyId": "replicate",
+      "company": "Replicate",
+      "platform": "G2",
+      "rating": 4.5,
+      "reviewCount": 26,
+      "url": "https://www.g2.com/products/cloudflare-inc-replicate/reviews",
+      "collectedAt": "2026-12-26",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 26,
+        "5": 73
+      },
+      "notes": "G2 lists Replicate \"By Cloudflare, Inc.\"; 25 reviews in last 12 months."
+    },
+    {
+      "companyId": "replicate",
+      "company": "Replicate",
+      "platform": "Capterra",
+      "rating": 4.2,
+      "reviewCount": 4,
+      "url": "https://www.capterra.com/p/10014824/Replicate/",
+      "collectedAt": "2026-12-26",
+      "notes": "Capterra: 4.2 from 4 reviews (all 4-star); last updated Nov 27, 2026."
+    },
+    {
+      "companyId": "runpod",
+      "company": "RunPod",
+      "platform": "G2",
+      "rating": 4.7,
+      "reviewCount": 124,
+      "url": "https://www.g2.com/products/runpod/reviews",
+      "collectedAt": "2026-12-26",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 13,
+        "5": 84
+      },
+      "notes": "110 reviews in last 12 months. G2 summary: easy setup, competitive pricing, GPU availability is a recurring limitation."
+    },
+    {
+      "companyId": "together-ai",
+      "company": "Together AI",
+      "platform": "G2",
+      "rating": 4.3,
+      "reviewCount": 93,
+      "url": "https://www.g2.com/products/together-ai/reviews",
+      "collectedAt": "2026-12-26",
+      "distribution": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 39,
+        "5": 59
+      },
+      "notes": "G2 summary: fast inference and convenient API, but beginners may struggle and dedicated endpoint costs accumulate."
+    },
+    {
+      "companyId": "modal-labs",
+      "company": "Modal Labs",
+      "platform": "G2",
+      "rating": 4.2,
+      "reviewCount": 27,
+      "url": "https://www.g2.com/products/modal-labs/reviews",
+      "collectedAt": "2026-12-26",
+      "distribution": {
+        "1": 0,
+        "2": 3,
+        "3": 3,
+        "4": 33,
+        "5": 59
+      },
+      "notes": "27 reviews in last 12 months."
+    },
+    {
+      "companyId": "fireworks-ai",
+      "company": "Fireworks AI",
+      "platform": "G2",
+      "rating": 4.2,
+      "reviewCount": 53,
+      "url": "https://www.g2.com/products/fireworks/reviews",
+      "collectedAt": "2026-12-26",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 5,
+        "4": 41,
+        "5": 52
+      },
+      "notes": "34 reviews in last 12 months."
+    },
+    {
+      "companyId": "openrouter",
+      "company": "OpenRouter",
+      "platform": "G2",
+      "rating": 4.4,
+      "reviewCount": 98,
+      "url": "https://www.g2.com/sellers/openrouter",
+      "collectedAt": "2026-12-26",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 4,
+        "4": 27,
+        "5": 68
+      },
+      "notes": "G2 seller page: 98 reviews, 4.4/5, serving customers since 2023."
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Collected sample from public review pages; not representative of all reviews. Public rating independent of sample.",
+    "checkedAt": "2026-12-26",
+    "pages": [],
+    "counts": {
+      "runpod": 3,
+      "replicate": 1
+    }
+  },
+  "brandLogos": {
+    "runware": "/brand/agent-mochi.webp",
+    "fal": "",
+    "replicate": "",
+    "runpod": "",
+    "together-ai": "",
+    "modal-labs": "",
+    "fireworks-ai": "",
+    "openrouter": ""
+  },
+  "names": {
+    "runware": "Runware",
+    "fal": "fal (fal.ai)",
+    "replicate": "Replicate",
+    "runpod": "RunPod",
+    "together-ai": "Together AI",
+    "modal-labs": "Modal Labs",
+    "fireworks-ai": "Fireworks AI",
+    "openrouter": "OpenRouter"
+  },
+  "profiles": {
+    "runware": {
+      "model": [
+        "AI inference platform: model APIs and serverless/reserved GPU compute",
+        "AI 추론 플랫폼(모델 API·서버리스/예약 GPU 컴퓨트)"
+      ],
+      "price": [
+        "From Per generation / per token",
+        "시작가 Per generation / per token"
+      ],
+      "priceUrl": "https://runware.ai/pricing",
+      "difference": [
+        "Runware is an AI inference platform that puts 400K+ image, video, audio, LLM and 3D models behind one API, plus serverless GPUs and reserved bare-metal compute on its own modular Sonic Pods data centers.",
+        "Runware는 이미지·비디오·오디오·LLM·3D 400K+ 모델을 하나의 API로 호출하고, 자체 모듈형 데이터센터 'Sonic Pods' 기반의 서버리스 GPU와 예약형 베어메탈 컴퓨트까지 함께 제공하는 AI 추론 플랫폼이다."
+      ]
+    }
+  },
+  "ownId": "runware"
+}
